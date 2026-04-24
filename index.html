@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rush Theatre | Experience the Magic of Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 Rush Theatre</h1>
+    <nav>
+        <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Now Showing</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Experience the Magic of Movies</h2>
+    <p>Big screens. Great sound. The best seats in town.</p>
+    <a href="#" class="btn">Book Tickets</a>
+</section>
+
+<section class="movies">
+    <h2>Now Showing</h2>
+    <div class="movie-grid">
+        <div class="movie-card">
+            <span class="badge">Now Showing</span>
+            <div class="movie-poster"></div>
+            <h3>John Wick: Chapter 4</h3>
+            <p>Genre: Action | Thriller</p>
+            <div class="showtimes">
+                <span>12:30 PM</span>
+                <span>3:45 PM</span>
+                <span>7:00 PM</span>
+                <span>9:30 PM</span>
+            </div>
+            <a href="#" class="btn">Book Now</a>
+        </div>
+
+        <div class="movie-card">
+            <span class="badge">Now Showing</span>
+            <div class="movie-poster"></div>
+            <h3>The Super Mario Bros. Movie</h3>
+            <p>Genre: Comedy | Animation</p>
+            <div class="showtimes">
+                <span>11:00 AM</span>
+                <span>2:00 PM</span>
+                <span>5:00 PM</span>
+                <span>8:00 PM</span>
+            </div>
+            <a href="#" class="btn">Book Now</a>
+        </div>
+
+        <div class="movie-card">
+            <span class="badge">Now Showing</span>
+            <div class="movie-poster"></div>
+            <h3>Oppenheimer</h3>
+            <p>Genre: Drama | History</p>
+            <div class="showtimes">
+                <span>1:00 PM</span>
+                <span>4:30 PM</span>
+                <span>8:00 PM</span>
+            </div>
+            <a href="#" class="btn">Book Now</a>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>Rush Theatre has been the heart of downtown entertainment since 1999. Experience movies in stunning 4K projection with immersive surround sound.</p>
+    <p><strong>📍 Location:</strong> 123 Main Street, Metropolis</p>
+    <details>
+        <summary>✨ More About Our Theater</summary>
+        <p>State-of-the-art Dolby Atmos sound, luxury recliner seats, and monthly membership rewards! 🎉</p>
+    </details>
+</section>
+
+<section class="newsletter">
+    <h3>📧 Stay Updated</h3>
+    <p>Get weekly showtimes and exclusive offers!</p>
+    <form>
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn">Subscribe</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Rush Theatre. All rights reserved.</p>
+    <p>📞 (123) 456-7890 | 📧 hello@rushtheatre.com</p>
+    <div class="social">
+        <a href="#">📘</a>
+        <a href="#">📸</a>
+        <a href="#">🐦</a>
+    </div>
+</footer>
+
+<script>
+    // Booking button alert
+    document.querySelectorAll('.movie-card .btn').forEach(button => {
+        button.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('🎟️ Thanks for booking! Your tickets will be available at the box office.');
+        });
+    });
+    
+    // Hero button alert
+    document.querySelector('.hero .btn').addEventListener('click', (e) => {
+        e.preventDefault();
+        alert('🎬 Welcome to Rush Theatre! Select a movie to book tickets.');
+    });
+    
+    // Newsletter subscription
+    const newsletterForm = document.querySelector('.newsletter form');
+    if(newsletterForm) {
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = newsletterForm.querySelector('input').value;
+            alert(`📧 Thanks for subscribing! Updates will be sent to ${email}`);
+            newsletterForm.reset();
+        });
+    }
+</script>
+
+</body>
+</html>
